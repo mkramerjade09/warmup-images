@@ -1,0 +1,163 @@
+.uwmvirtualtour {
+    position: relative;
+    display: block;
+    width: 100%;
+    min-width: 300px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 3px;
+    background: #f8f8f8;
+    border: 1px solid #e5e5e5;
+}
+
+.uwmvirtualtour.uvt-square {
+    max-width: 400px;
+}
+
+.uwmvirtualtour .image-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.uwmvirtualtour img {
+    display: block;
+    height: auto;
+    width: 100%;
+}
+
+.uwmvirtualtour a {
+    display: block;
+}
+
+.uwmvirtualtour a,
+.uwmvirtualtour a:hover {
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.uwmvirtualtour a:hover .hover-overlay {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.uwmvirtualtour .title {
+    text-align: center !important;
+    margin: 0 !important;
+    padding: 20px !important;
+    background: #ffbd00 !important;
+    color: #000 !important;
+    line-height: 1.2273em !important;
+    font-size: 1rem !important;
+    font-weight: 500 !important;
+    font-family: Helvetica Neue, Helvetica, Arial, sans-serif !important;
+    text-shadow: none !important;
+    text-transform: none !important;
+    font-style: normal !important;
+    border: none !important;
+}
+
+.uwmvirtualtour.uvt-default .title {
+    font-size: 1.125rem !important;
+}
+
+.uwmvirtualtour.uvt-default .title.uvt-text-sm {
+    font-size:1.05rem !important;
+}
+
+.uwmvirtualtour.uvt-square .title {
+    padding: 55px !important;
+    font-size: 1.25rem !important;
+}
+
+.uwmvirtualtour.uvt-button .title {
+    padding: 10px !important;
+    background: none !important;
+}
+
+.uwmvirtualtour.uvt-button .title.uvt-text-sm {
+    font-size:.9375rem !important;
+}
+
+.uwmvirtualtour .image-wrap {
+    position: relative;
+}
+
+.uwmvirtualtour .hover-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    transition: background .25s ease-in-out;
+    -moz-transition: background .25s ease-in-out;
+    -webkit-transition: background .25s ease-in-out;
+    background: rgba(0, 0, 0, 0);
+}
+
+.uwmvirtualtour .icon-overlay {
+    font-size: 3em;
+    position: absolute;
+    z-index: 2;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -moz-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+    -webkit-align-items: center;
+    -moz-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+}
+
+.uwmvirtualtour .icon-overlay svg {
+    fill:#fff;
+    width:1.75em;
+    margin:0 auto;
+}
+
+.uwmvirtualtour.uvt-square .icon-overlay svg {
+    width:1.5em;
+}
+
+.uwmvirtualtour.uvt-button .icon-overlay {
+    font-size: 1.75em;
+}
+
+.uwmvirtualtour .fa-stack {
+    position: static;
+}
+
+.uwmvirtualtour .fa-circle-thin {
+    color: #fff;
+}
+
+.uwmvirtualtour .fa-map-marker {
+    color: #fff;
+}
+
+.uwmvirtualtour.uvt-button .image-wrap {
+    display: inline-block;
+    vertical-align: middle;
+    width: 50%;
+}
+
+.uwmvirtualtour.uvt-button .content-wrap {
+    display: block;
+    background: #ffbd00;
+}
+
+.uwmvirtualtour.uvt-button .content {
+    display: inline-block;
+    vertical-align: middle;
+    width: 50%;
+}
+
+@media screen and (max-width:768px) {
+    .uwmvirtualtour .icon-overlay svg {
+        width:1.5em;
+    }
+}

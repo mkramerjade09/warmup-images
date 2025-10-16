@@ -1,0 +1,27 @@
+html {
+    background-color: darkgreen;
+}
+
+.hero-image {
+    width: 100%;
+    height: auto;
+}
+
+body {
+    margin: 0px;
+}
+
+.diagram {
+    width: 100%;
+    height: auto;
+    min-width: 600px;
+
+}
+
+.centered-max-width {
+    width: 100%;
+    height: auto;
+    max-width: 800px;
+    margin: auto;
+    display: block;
+}
